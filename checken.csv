@@ -1,0 +1,53 @@
+normalized_name,target_gene
+Anastrozole,CYP19A1
+Capecitabine,TYMS
+Carboplatin,DNA
+Cisplatin,DNA
+Clodronate Disodium,ATP METABOLISM
+Clodronic Acid,ATP METABOLISM
+Cyclophosphamide,DNA
+Docetaxel,TUBB
+Doxorubicin,TOP2A
+Doxorubicin Hydrochloride,TOP2A
+Epirubicin,TOP2A
+Etoposide,TOP2A
+Everolimus,MTOR
+Exemestane,CYP19A1
+Fluorouracil,TYMS
+Fulvestrant,ESR1
+Gemcitabine,RRM1
+Gemcitabine Hydrochloride,RRM1
+Goserelin,GNRHR
+Goserelin Acetate,GNRHR
+Ibandronate Sodium,FDPS
+Ifosfamide,DNA
+Ixabepilone,TUBB
+Lapatinib,ERBB2
+Letrozole,CYP19A1
+Leuprolide,GNRHR
+Leuprolide Acetate,GNRHR
+Megestrol Acetate,PGR
+Mesna,REACTIVE_METABOLITE_SCAVENGING
+Metformin,PRKAA1
+Methotrexate,DHFR
+Mitomycin,DNA
+Mitoxantrone,TOP2A
+Nab-paclitaxel,TUBB
+Paclitaxel,TUBB
+Palonosetron Hydrochloride,HTR3A
+Pamidronate Disodium,FDPS
+Pamidronic Acid,FDPS
+Pegylated Liposomal Doxorubicin Hydrochloride,TOP2A
+Pemetrexed,TYMS
+Prednisone,NR3C1
+Tamoxifen,ESR1
+Tamoxifen Citrate,ESR1
+Tesetaxel,TUBB
+Toremifene Citrate,ESR1
+Trabectedin,DNA
+Triptorelin,GNRHR
+Vinblastine,TUBB
+Vincristine,TUBB
+Vinorelbine,TUBB
+Vinorelbine Tartrate,TUBB
+Zoledronic Acid,FDPS
