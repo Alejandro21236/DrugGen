@@ -1,0 +1,12 @@
+{
+  "cohort": "TCGA-BRCA",
+  "n_cases_with_matched_therapy_events": 742,
+  "n_cases_with_observed_response_events": 194,
+  "n_clinical_cases": 1098,
+  "n_final_intersection_cases": 1045,
+  "n_hallmark_cases": 1095,
+  "n_histology_cases": 1048,
+  "n_missing_drug_embedding_rows_final_cases": 122,
+  "n_rna_cases": 1095,
+  "n_therapy_events_matched_final_cases": 2246
+}

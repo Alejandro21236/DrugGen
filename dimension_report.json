@@ -1,0 +1,61 @@
+{
+  "clinical_dim_raw": 8,
+  "drug_index_file": "/fs/scratch/PAS2942/Alejandro/RNA/drugs/SMILES/smiles_selfies_index.tsv",
+  "drug_morgan_dim": 512,
+  "drug_selfies_ids_dim": 160,
+  "drug_source": "PubChem-derived SMILES/SELFIES index",
+  "hallmark_dim_raw": 50,
+  "histology_cell_dim": 1280,
+  "histology_cell_type_dim": 161,
+  "histology_dimension_details": {
+    "cell_dim": 1280,
+    "cell_dim_counts": {
+      "1280": 12537137
+    },
+    "cell_type_dim": 161,
+    "examples": [
+      {
+        "coord": "(0, 16384)",
+        "file": "/fs/scratch/PAS2942/Users/AbdulRehman/ResearchProjects/genemutations/datasets/brca_dataset/TCGA-3C-AALI-01Z-00-DX1.F6E9A5DF-D8FB-45CF-B4BD-C6B76294C291.npy",
+        "n_cell_embeddings": 0,
+        "patch_dim_seen": 1536
+      },
+      {
+        "coord": "(0, 16896)",
+        "file": "/fs/scratch/PAS2942/Users/AbdulRehman/ResearchProjects/genemutations/datasets/brca_dataset/TCGA-3C-AALI-01Z-00-DX1.F6E9A5DF-D8FB-45CF-B4BD-C6B76294C291.npy",
+        "n_cell_embeddings": 0,
+        "patch_dim_seen": 1536
+      },
+      {
+        "coord": "(0, 17408)",
+        "file": "/fs/scratch/PAS2942/Users/AbdulRehman/ResearchProjects/genemutations/datasets/brca_dataset/TCGA-3C-AALI-01Z-00-DX1.F6E9A5DF-D8FB-45CF-B4BD-C6B76294C291.npy",
+        "n_cell_embeddings": 0,
+        "patch_dim_seen": 1536
+      },
+      {
+        "coord": "(0, 17920)",
+        "file": "/fs/scratch/PAS2942/Users/AbdulRehman/ResearchProjects/genemutations/datasets/brca_dataset/TCGA-3C-AALI-01Z-00-DX1.F6E9A5DF-D8FB-45CF-B4BD-C6B76294C291.npy",
+        "n_cell_embeddings": 0,
+        "patch_dim_seen": 1536
+      },
+      {
+        "coord": "(0, 18432)",
+        "file": "/fs/scratch/PAS2942/Users/AbdulRehman/ResearchProjects/genemutations/datasets/brca_dataset/TCGA-3C-AALI-01Z-00-DX1.F6E9A5DF-D8FB-45CF-B4BD-C6B76294C291.npy",
+        "n_cell_embeddings": 0,
+        "patch_dim_seen": 1536
+      }
+    ],
+    "hist_meta_dim": 167,
+    "n_histology_files_checked": 64,
+    "n_histology_files_failed": 0,
+    "n_histology_files_total": 1113,
+    "n_patch_tokens_seen_in_checked_files": 1067350,
+    "patch_dim": 1536,
+    "patch_dim_counts": {
+      "1536": 1067350
+    }
+  },
+  "histology_meta_dim": 167,
+  "histology_patch_dim": 1536,
+  "rna_dim_raw": 59427
+}

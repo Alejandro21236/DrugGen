@@ -1,0 +1,123 @@
+case_id	raw_agent	matched_index_raw_name	normalized_drug_name	treatment_type	treatment_outcome	response_bin	response_observed	reason	missing_file_keys	morgan_file	selfies_ids_file
+TCGA-A2-A04W	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A2FB	Trastuzumab			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0T1	Trastuzumab			Targeted Molecular Therapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A15E	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A1-A0SN	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LL-A6FR	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A3XV	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AQ-A7U7	Rituximab			Immunotherapy (Including Vaccines)	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-A6ZG	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LL-A5YL	Trastuzumab			Chemotherapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0H7	Clinical Trial			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0EQ	AE37 Peptide/GM-CSF Vaccine			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0EQ	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-AA10	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24U	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24U	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24Q	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24Q	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24Q	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A03P	Bevacizumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A12D	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A3DX	Trastuzumab			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A0JE	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A24V	Bevacizumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A6SD	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-3C-AALJ	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-3C-AALJ	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A0JM	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0DZ	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0D3	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-UL-AAZ6	Trastuzumab			Chemotherapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A3W5	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A1AT	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A1PD	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0AZ	Bevacizumab			Immunotherapy (Including Vaccines)	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A15H	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A8-A07I	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0CK	Nelipepimut-S			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A1J5	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A0TQ	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A0TQ	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A0TQ	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A8-A08O	Bevacizumab			Targeted Molecular Therapy	Progressive Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A254	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A254	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A254	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A14X	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A3TM	Clinical Trial Agent			Immunotherapy (Including Vaccines)	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LL-A9Q3	Trastuzumab			Immunotherapy (Including Vaccines)	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LL-A5YP	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A2BK	Bevacizumab			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A12C	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A1LE	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A04X	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A2LJ	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0ER	Nelipepimut-S			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AQ-A04H	Trastuzumab			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0HY	Trastuzumab			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A1B1	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A7-A13E	Bevacizumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0EW	Denosumab			Ancillary Treatment	Progressive Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A1OZ	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A7-A2KD	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-AA14	Trastuzumab			Targeted Molecular Therapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-AA14	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A03N	Denosumab			Pharmaceutical Therapy, NOS	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LD-A9QF	Trastuzumab			Chemotherapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A1B0	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A04Y	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A04Y	Trastuzumab			Pharmaceutical Therapy, NOS			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A14Y	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A250	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A250	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A250	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A158	Taxane Compound			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A3XS	Bevacizumab			Ancillary Treatment	Progressive Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A152	Trastuzumab			Chemotherapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0CQ	AE37 Peptide/GM-CSF Vaccine			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A2LO	Bevacizumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A25E	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A1J3	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0EO	Nelipepimut-S			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-GM-A2DA	Trastuzumab			Immunotherapy (Including Vaccines)	Stable Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-GM-A2DA	Trastuzumab			Immunotherapy (Including Vaccines)	Stable Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0YG	Trastuzumab			Targeted Molecular Therapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-3C-AALK	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-3C-AALK	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0AW	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0CX	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-BH-A0EE	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-AA0Z	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AQ-A0Y5	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-EW-A2FS	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-D8-A27N	Trastuzumab			Chemotherapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AO-A0JL	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A62V	Denosumab			Ancillary Treatment	Partial Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0EY	Trastuzumab			Targeted Molecular Therapy	Treatment Ongoing		0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A7-A4SF	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A8-A08B	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A0SY	Trastuzumab			Targeted Molecular Therapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-GM-A2DC	Clinical Trial Agent			Chemotherapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A3XY	Denosumab			Ancillary Treatment	Progressive Disease	0.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A14P	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-AA15	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A255	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A255	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A14W	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-A6ZH	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-LL-A5YN	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A1LG	Clinical Trial			Pharmaceutical Therapy, NOS			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A107	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A107	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A107	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A8-A08X	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AC-A2FO	Hormone Therapy			Hormone Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-AR-A1AX	Trastuzumab			Immunotherapy (Including Vaccines)			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A10B	Bevacizumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A8-A08P	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-E2-A1LB	Trastuzumab			Chemotherapy			0	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-A6ZF	Trastuzumab			Immunotherapy (Including Vaccines)	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-S3-A6ZF	Pegfilgrastim			Ancillary Treatment	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
+TCGA-A2-A3XZ	Trastuzumab			Targeted Molecular Therapy	Complete Response	1.0	1	no_matching_pubchem_smiles_selfies_embedding			
